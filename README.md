@@ -20,4 +20,3 @@ step-by-step instructions.
 - Organising files into folders
 
 ## Run locally
-Clone the repository and open `index.html` in your browser.# odin-recipes
