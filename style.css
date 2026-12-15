@@ -1,15 +1,40 @@
-* {
-    font-family: "Times New Roman", serif;
-    font-size: 18px;
-    font-weight: bold;
+body {
+  
     background-color: #fdf3e3;
     text-align: center;
 }
 
 h1 {
-    font-size: 36px;
+    font-size: 56px;
+    font-family: Georgia, serif;
     text-align: center;
     font-weight: bold;
-    font-family: verdana, sans-serif;
-    color: navy #14213d;
+    color: #14213d;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    box-sizing: border-box;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    background-color: white;
+    color: #14213d;
+    width: 520px;
+    margin: 24px auto;
+    padding: 24px 12px;
+    border: 1px solid #e5e0d5;
+    border-radius: 12px;
+}
+
+
+a {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #d97706;
+  text-decoration: none;
 }
