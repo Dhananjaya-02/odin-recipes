@@ -1,0 +1,15 @@
+* {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #fdf3e3;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+    font-weight: bold;
+    font-family: verdana, sans-serif;
+    color: navy #14213d;
+}
