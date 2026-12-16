@@ -1,6 +1,6 @@
 body {
   
-    background-color: #fdf3e3;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
     text-align: center;
 }
 
@@ -21,7 +21,7 @@ li {
     box-sizing: border-box;
     font-size: 32px;
     font-family: Georgia, serif;
-    background-color: white;
+    background: #fefae0;
     color: #14213d;
     width: 520px;
     margin: 24px auto;
